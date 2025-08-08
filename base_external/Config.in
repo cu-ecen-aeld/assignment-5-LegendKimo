@@ -1,0 +1,5 @@
+# base_external/Config.in
+#
+# Sources the package's Config.in so that the package shows up in make menuconfig
+#
+source "package/aesd-assignments/Config.in"
